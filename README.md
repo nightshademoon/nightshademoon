@@ -1,7 +1,7 @@
 <img width="731" height="583" alt="image" 
 src="https://github.com/nightshademoon/azuzu/blob/dcb9a83695b208bb2f64e2a382a49ae6fe3059bf/c7a1d6a2-e8a6-4ca6-bc74-49cb743c43be.jpeg" />
 
-<br>　　　　　　　　　　　　　　　　　﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌໒꒱.⊹ ࣪ ˖
+<br>　　　　　　　　　　　　　　﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌໒꒱.⊹ ࣪ ˖
 
 <img width="731" height="583" alt="image" 
 src="https://github.com/nightshademoon/azuzu/blob/dcb9a83695b208bb2f64e2a382a49ae6fe3059bf/Azuretime%20Banner_.jpeg" />
