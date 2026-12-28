@@ -4,11 +4,11 @@ src="https://github.com/nightshademoon/azuzu/blob/dcb9a83695b208bb2f64e2a382a49a
 <img width="731" height="583" alt="image" 
 src="https://github.com/nightshademoon/azuzu/blob/dcb9a83695b208bb2f64e2a382a49ae6fe3059bf/Azuretime%20Banner_.jpeg" />
 
-　　　　　　　　　　　　　　　　[zyolol](https://itooshii.lol/lwpnhii) 　;　　[atabook](https://ov3rssewc09.atabook.org/)　
+　　　　　　　　　　　　　　　　　　[zyolol](https://itooshii.lol/lwpnhii) 　;　　[atabook](https://ov3rssewc09.atabook.org/)　
 
 
 
-　　　　　　　　　　　　　　　　　　<a href="https://hits.sh/github.com/poisonviruslovedlife/"><img alt="Hits" src="https://hits.sh/github.com/poisonviruslovedlife.svg?style=plastic&label=nsade&extraCount=2900&color=2f1471&labelColor=5e5374"/></a>
+　　　　　　　　　　　　　　　　　　　　<a href="https://hits.sh/github.com/poisonviruslovedlife/"><img alt="Hits" src="https://hits.sh/github.com/poisonviruslovedlife.svg?style=plastic&label=nsade&extraCount=2900&color=2f1471&labelColor=5e5374"/></a>
 
                      
 <!--
